@@ -4,7 +4,7 @@
       "state_code": "OS",
       "state_name": "Osun",
       "zone": "SW",
-      "postings_total": 851,
+      "postings_total": 881,
       "postings_with_salary": 28,
       "median_salary": 1000000.0,
       "p25_salary": 175000.0,
@@ -14,8 +14,8 @@
       "state_code": "RI",
       "state_name": "Rivers",
       "zone": "SS",
-      "postings_total": 2360,
-      "postings_with_salary": 108,
+      "postings_total": 2409,
+      "postings_with_salary": 109,
       "median_salary": 250000.0,
       "p25_salary": 125000.0,
       "p75_salary": 350000.0
@@ -24,27 +24,17 @@
       "state_code": "KN",
       "state_name": "Kano",
       "zone": "NW",
-      "postings_total": 514,
-      "postings_with_salary": 42,
+      "postings_total": 527,
+      "postings_with_salary": 46,
       "median_salary": 250000.0,
       "p25_salary": 175000.0,
-      "p75_salary": 450000.0
-    },
-    {
-      "state_code": "OG",
-      "state_name": "Ogun",
-      "zone": "SW",
-      "postings_total": 1790,
-      "postings_with_salary": 316,
-      "median_salary": 250000.0,
-      "p25_salary": 125000.0,
-      "p75_salary": 275000.0
+      "p75_salary": 425000.0
     },
     {
       "state_code": "NI",
       "state_name": "Niger",
       "zone": "NC",
-      "postings_total": 539,
+      "postings_total": 600,
       "postings_with_salary": 161,
       "median_salary": 200000.0,
       "p25_salary": 110000.0,
@@ -54,18 +44,58 @@
       "state_code": "LA",
       "state_name": "Lagos",
       "zone": "SW",
-      "postings_total": 25889,
-      "postings_with_salary": 4352,
+      "postings_total": 26269,
+      "postings_with_salary": 4435,
       "median_salary": 200000.0,
       "p25_salary": 125000.0,
       "p75_salary": 325000.0
     },
     {
+      "state_code": "EN",
+      "state_name": "Enugu",
+      "zone": "SE",
+      "postings_total": 989,
+      "postings_with_salary": 83,
+      "median_salary": 175000.0,
+      "p25_salary": 110000.0,
+      "p75_salary": 250000.0
+    },
+    {
       "state_code": "FC",
       "state_name": "FCT",
       "zone": "NC",
-      "postings_total": 5570,
-      "postings_with_salary": 974,
+      "postings_total": 5666,
+      "postings_with_salary": 981,
+      "median_salary": 175000.0,
+      "p25_salary": 125000.0,
+      "p75_salary": 250000.0
+    },
+    {
+      "state_code": "AB",
+      "state_name": "Abia",
+      "zone": "SE",
+      "postings_total": 773,
+      "postings_with_salary": 51,
+      "median_salary": 175000.0,
+      "p25_salary": 125000.0,
+      "p75_salary": 300000.0
+    },
+    {
+      "state_code": "KW",
+      "state_name": "Kwara",
+      "zone": "NC",
+      "postings_total": 374,
+      "postings_with_salary": 22,
+      "median_salary": 175000.0,
+      "p25_salary": 75000.0,
+      "p75_salary": 350000.0
+    },
+    {
+      "state_code": "AN",
+      "state_name": "Anambra",
+      "zone": "SE",
+      "postings_total": 817,
+      "postings_with_salary": 67,
       "median_salary": 175000.0,
       "p25_salary": 125000.0,
       "p75_salary": 250000.0
@@ -74,71 +104,31 @@
       "state_code": "DE",
       "state_name": "Delta",
       "zone": "SS",
-      "postings_total": 889,
+      "postings_total": 892,
       "postings_with_salary": 36,
       "median_salary": 175000.0,
       "p25_salary": 125000.0,
       "p75_salary": 193750.0
     },
     {
-      "state_code": "EN",
-      "state_name": "Enugu",
-      "zone": "SE",
-      "postings_total": 965,
-      "postings_with_salary": 82,
-      "median_salary": 175000.0,
-      "p25_salary": 110000.0,
-      "p75_salary": 250000.0
-    },
-    {
-      "state_code": "KW",
-      "state_name": "Kwara",
-      "zone": "NC",
-      "postings_total": 372,
-      "postings_with_salary": 22,
-      "median_salary": 175000.0,
-      "p25_salary": 75000.0,
-      "p75_salary": 350000.0
-    },
-    {
-      "state_code": "AB",
-      "state_name": "Abia",
-      "zone": "SE",
-      "postings_total": 745,
-      "postings_with_salary": 50,
+      "state_code": "OG",
+      "state_name": "Ogun",
+      "zone": "SW",
+      "postings_total": 1822,
+      "postings_with_salary": 322,
       "median_salary": 175000.0,
       "p25_salary": 125000.0,
-      "p75_salary": 325000.0
+      "p75_salary": 250000.0
     },
     {
       "state_code": "ON",
       "state_name": "Ondo",
       "zone": "SW",
-      "postings_total": 495,
+      "postings_total": 498,
       "postings_with_salary": 20,
       "median_salary": 175000.0,
       "p25_salary": 125000.0,
       "p75_salary": 450000.0
-    },
-    {
-      "state_code": "AN",
-      "state_name": "Anambra",
-      "zone": "SE",
-      "postings_total": 812,
-      "postings_with_salary": 67,
-      "median_salary": 175000.0,
-      "p25_salary": 125000.0,
-      "p75_salary": 250000.0
-    },
-    {
-      "state_code": "OY",
-      "state_name": "Oyo",
-      "zone": "SW",
-      "postings_total": 1776,
-      "postings_with_salary": 157,
-      "median_salary": 125000.0,
-      "p25_salary": 75000.0,
-      "p75_salary": 175000.0
     },
     {
       "state_code": "BE",
@@ -154,8 +144,18 @@
       "state_code": "AK",
       "state_name": "Akwa Ibom",
       "zone": "SS",
-      "postings_total": 577,
+      "postings_total": 580,
       "postings_with_salary": 34,
+      "median_salary": 125000.0,
+      "p25_salary": 75000.0,
+      "p75_salary": 175000.0
+    },
+    {
+      "state_code": "OY",
+      "state_name": "Oyo",
+      "zone": "SW",
+      "postings_total": 1796,
+      "postings_with_salary": 158,
       "median_salary": 125000.0,
       "p25_salary": 75000.0,
       "p75_salary": 175000.0
@@ -164,8 +164,8 @@
       "state_code": "IM",
       "state_name": "Imo",
       "zone": "SE",
-      "postings_total": 389,
-      "postings_with_salary": 34,
+      "postings_total": 413,
+      "postings_with_salary": 35,
       "median_salary": 125000.0,
       "p25_salary": 110000.0,
       "p75_salary": 200000.0
@@ -174,7 +174,7 @@
       "state_code": "ED",
       "state_name": "Edo",
       "zone": "SS",
-      "postings_total": 897,
+      "postings_total": 898,
       "postings_with_salary": 49,
       "median_salary": 125000.0,
       "p25_salary": 75000.0,
@@ -184,7 +184,7 @@
       "state_code": "PL",
       "state_name": "Plateau",
       "zone": "NC",
-      "postings_total": 274,
+      "postings_total": 285,
       "postings_with_salary": 22,
       "median_salary": 100000.0,
       "p25_salary": 40000.0,
@@ -195,11 +195,11 @@
     {
       "company_key": "Dangote",
       "display_name": "Dangote",
-      "postings": 376,
+      "postings": 386,
       "top_titles": [
         "general manager production",
-        "sectional head instrumentation",
-        "store manager issuing"
+        "technician mechanical l",
+        "security guard"
       ],
       "top_state": "Lagos",
       "with_salary": 0
@@ -207,19 +207,19 @@
     {
       "company_key": "Ascentech Services Limited",
       "display_name": "Ascentech Services Limited",
-      "postings": 343,
+      "postings": 347,
       "top_titles": [
         "electrical engineer",
         "sales executive",
-        "admin officer"
+        "human resources manager"
       ],
       "top_state": "Lagos",
-      "with_salary": 88
+      "with_salary": 90
     },
     {
       "company_key": "Moniepoint Inc.",
       "display_name": "Moniepoint Inc.",
-      "postings": 268,
+      "postings": 259,
       "top_titles": [
         "business relationship manager",
         "field credit officer",
@@ -243,11 +243,11 @@
     {
       "company_key": "Amaiden Energy Nigeria",
       "display_name": "Amaiden Energy Nigeria",
-      "postings": 177,
+      "postings": 180,
       "top_titles": [
         "engineering process engineer",
-        "projects contracts advisor",
-        "learning officer"
+        "learning officer",
+        "analyst"
       ],
       "top_state": "Lagos",
       "with_salary": 0
@@ -255,25 +255,13 @@
     {
       "company_key": "Dragnet Nigeria",
       "display_name": "Dragnet Nigeria",
-      "postings": 163,
+      "postings": 165,
       "top_titles": [
         "medical officer",
         "laboratory scientist",
-        "nursing officer lagos"
+        "medical officer vi"
       ],
       "top_state": "Lagos",
-      "with_salary": 0
-    },
-    {
-      "company_key": "IITA - International Institute of Tropical Agriculture",
-      "display_name": "IITA - International Institute of Tropical Agriculture",
-      "postings": 140,
-      "top_titles": [
-        "state helpdesk officer",
-        "driver",
-        "training officer"
-      ],
-      "top_state": "Oyo",
       "with_salary": 0
     },
     {
@@ -289,15 +277,15 @@
       "with_salary": 0
     },
     {
-      "company_key": "Aldelia Limited",
-      "display_name": "Aldelia Limited",
-      "postings": 137,
+      "company_key": "IITA - International Institute of Tropical Agriculture",
+      "display_name": "IITA - International Institute of Tropical Agriculture",
+      "postings": 136,
       "top_titles": [
-        "procurement executive",
-        "deputy chief security officer",
-        "partnership manager"
+        "state helpdesk officer",
+        "training officer",
+        "driver"
       ],
-      "top_state": "Lagos",
+      "top_state": "Oyo",
       "with_salary": 0
     },
     {
@@ -306,8 +294,8 @@
       "postings": 136,
       "top_titles": [
         "technologist",
-        "lab supervisor",
-        "confidential secretary"
+        "confidential secretary",
+        "hall attendant"
       ],
       "top_state": "Osun",
       "with_salary": 0
@@ -325,33 +313,21 @@
       "with_salary": 0
     },
     {
-      "company_key": "FMR AGENCY",
-      "display_name": "FMR AGENCY",
-      "postings": 116,
+      "company_key": "Aldelia Limited",
+      "display_name": "Aldelia Limited",
+      "postings": 134,
       "top_titles": [
-        "operations manager",
-        "sales representative",
-        "apartment manager"
+        "warehouse fulfilment manager",
+        "bids tendering executive",
+        "material assistant"
       ],
       "top_state": "Lagos",
-      "with_salary": 69
-    },
-    {
-      "company_key": "Wertvoll Consulting Services",
-      "display_name": "Wertvoll Consulting Services",
-      "postings": 116,
-      "top_titles": [
-        "maintenance",
-        "kitchen assistant",
-        "cook"
-      ],
-      "top_state": "Enugu",
       "with_salary": 0
     },
     {
       "company_key": "LEAM Consulting Limited",
       "display_name": "LEAM Consulting Limited",
-      "postings": 116,
+      "postings": 122,
       "top_titles": [
         "primary school teacher",
         "receptionist",
@@ -361,13 +337,37 @@
       "with_salary": 1
     },
     {
+      "company_key": "FMR AGENCY",
+      "display_name": "FMR AGENCY",
+      "postings": 118,
+      "top_titles": [
+        "sales representative",
+        "operations manager",
+        "brand manager"
+      ],
+      "top_state": "Lagos",
+      "with_salary": 70
+    },
+    {
+      "company_key": "Wertvoll Consulting Services",
+      "display_name": "Wertvoll Consulting Services",
+      "postings": 116,
+      "top_titles": [
+        "cook",
+        "waitress",
+        "bartender"
+      ],
+      "top_state": "Enugu",
+      "with_salary": 0
+    },
+    {
       "company_key": "Scruples Resources",
       "display_name": "Scruples Resources",
-      "postings": 114,
+      "postings": 111,
       "top_titles": [
         "project engineer",
-        "mechanical services",
-        "pigging specialist"
+        "pigging specialist",
+        "mechanical services"
       ],
       "top_state": "Lagos",
       "with_salary": 0
@@ -387,14 +387,26 @@
     {
       "company_key": "Fadac Resources",
       "display_name": "Fadac Resources",
-      "postings": 100,
+      "postings": 104,
       "top_titles": [
         "team member",
         "restaurant manager",
-        "sandwich maker"
+        "pizza maker"
       ],
       "top_state": "Lagos",
       "with_salary": 20
+    },
+    {
+      "company_key": "Whip Smart Service Providers Limited",
+      "display_name": "Whip Smart Service Providers Limited",
+      "postings": 99,
+      "top_titles": [
+        "social media strategist",
+        "recruiter",
+        "baking assistant"
+      ],
+      "top_state": "Lagos",
+      "with_salary": 93
     },
     {
       "company_key": "Obafemi Awolowo University Teaching Hospitals Complex OAUTHC",
@@ -413,9 +425,9 @@
       "display_name": "Fortune University",
       "postings": 97,
       "top_titles": [
-        "assistant lecturer accounting",
-        "graduate assistant general studies",
-        "lecturer accounting"
+        "library officer",
+        "lecturer educational management",
+        "medical officer"
       ],
       "top_state": "Bauchi",
       "with_salary": 0
@@ -423,26 +435,26 @@
     {
       "company_key": "Stanbic IBTC",
       "display_name": "Stanbic IBTC",
-      "postings": 97,
+      "postings": 95,
       "top_titles": [
         "banker business oyo",
         "virtual banker africa china banking",
-        "manager relationship mandarin speaking north"
+        "business banker enterprise banking"
       ],
       "top_state": "Lagos",
       "with_salary": 0
     },
     {
-      "company_key": "Whip Smart Service Providers Limited",
-      "display_name": "Whip Smart Service Providers Limited",
-      "postings": 95,
+      "company_key": "Viju Industries Nigeria Limited",
+      "display_name": "Viju Industries Nigeria Limited",
+      "postings": 94,
       "top_titles": [
-        "social media strategist",
-        "sales representative field marketer",
-        "sales manager"
+        "production manager",
+        "gas generator maintenance technician",
+        "welder"
       ],
       "top_state": "Lagos",
-      "with_salary": 89
+      "with_salary": 92
     },
     {
       "company_key": "Ajayi Polytechnic, Ikere-Ekiti",
@@ -457,82 +469,70 @@
       "with_salary": 0
     },
     {
-      "company_key": "Viju Industries Nigeria Limited",
-      "display_name": "Viju Industries Nigeria Limited",
-      "postings": 90,
-      "top_titles": [
-        "gas generator maintenance technician",
-        "production manager",
-        "pet water line production manager"
-      ],
-      "top_state": "Ogun",
-      "with_salary": 88
-    },
-    {
       "company_key": "Atiba University, Oyo",
       "display_name": "Atiba University, Oyo",
       "postings": 90,
       "top_titles": [
         "lecturer biochemistry",
         "lecturer literature",
-        "lecturer solid state physics"
+        "lecturer psychology"
       ],
       "top_state": "Oyo",
       "with_salary": 0
     },
     {
-      "company_key": "The African Medical Centre of Excellence AMCE",
-      "display_name": "The African Medical Centre of Excellence AMCE",
-      "postings": 87,
+      "company_key": "TeamAce Limited",
+      "display_name": "TeamAce Limited",
+      "postings": 88,
       "top_titles": [
-        "consultant intensivist",
-        "medical physicist",
-        "molecular pathologist"
+        "executive driver",
+        "sales executive",
+        "growth"
       ],
-      "top_state": "FCT",
-      "with_salary": 0
+      "top_state": "Lagos",
+      "with_salary": 43
     }
   ],
   "experience_bands": [
     {
       "band": "0-1 yr (entry)",
       "ord": 1,
-      "postings": 4392,
-      "pct_of_specified": 13.9,
+      "postings": 4436,
+      "pct_of_specified": 13.8,
       "pct_of_all": 7.6
     },
     {
       "band": "2-3 yr",
       "ord": 2,
-      "postings": 14339,
-      "pct_of_specified": 45.2,
+      "postings": 14584,
+      "pct_of_specified": 45.3,
       "pct_of_all": 24.9
     },
     {
       "band": "4-5 yr",
       "ord": 3,
-      "postings": 6903,
+      "postings": 7016,
       "pct_of_specified": 21.8,
       "pct_of_all": 12.0
     },
     {
       "band": "6-10 yr",
       "ord": 4,
-      "postings": 4986,
+      "postings": 5067,
       "pct_of_specified": 15.7,
       "pct_of_all": 8.7
     },
     {
       "band": "10+ yr (senior)",
       "ord": 5,
-      "postings": 1074,
-      "pct_of_specified": 3.4,
+      "postings": 1115,
+      "pct_of_specified": 3.5,
       "pct_of_all": 1.9
     },
     {
       "band": "unspecified",
       "ord": 99,
-      "postings": 25946,
+      "postings": 26342,
       "pct_of_specified": 0.0,
       "pct_of_all": 45.0
     }
@@ -540,82 +540,82 @@
   "top_titles": [
     {
       "title": "lecturer",
-      "postings": 908,
+      "postings": 928,
       "rank": 1,
-      "growth_ratio_wow": 0.01,
-      "recent_postings": 1,
-      "previous_postings": 97
+      "growth_ratio_wow": 0.31,
+      "recent_postings": 20,
+      "previous_postings": 65
     },
     {
       "title": "driver",
-      "postings": 516,
+      "postings": 530,
       "rank": 2,
-      "growth_ratio_wow": 1.2,
-      "recent_postings": 24,
-      "previous_postings": 20
+      "growth_ratio_wow": 0.96,
+      "recent_postings": 26,
+      "previous_postings": 27
     },
     {
       "title": "accountant",
-      "postings": 507,
+      "postings": 511,
       "rank": 3,
-      "growth_ratio_wow": 0.33,
-      "recent_postings": 4,
-      "previous_postings": 12
+      "growth_ratio_wow": 1.6,
+      "recent_postings": 8,
+      "previous_postings": 5
     },
     {
       "title": "sales executive",
-      "postings": 301,
+      "postings": 310,
       "rank": 4,
-      "growth_ratio_wow": 2.0,
-      "recent_postings": 18,
+      "growth_ratio_wow": 2.33,
+      "recent_postings": 21,
       "previous_postings": 9
     },
     {
       "title": "executive assistant",
-      "postings": 299,
+      "postings": 302,
       "rank": 5,
-      "growth_ratio_wow": 0.47,
+      "growth_ratio_wow": 0.64,
       "recent_postings": 7,
-      "previous_postings": 15
+      "previous_postings": 11
     },
     {
       "title": "business development manager",
-      "postings": 244,
+      "postings": 245,
       "rank": 6,
-      "growth_ratio_wow": 2.0,
-      "recent_postings": 20,
-      "previous_postings": 10
+      "growth_ratio_wow": 0.67,
+      "recent_postings": 12,
+      "previous_postings": 18
     },
     {
       "title": "front desk officer",
-      "postings": 237,
+      "postings": 241,
       "rank": 7,
-      "growth_ratio_wow": 0.44,
-      "recent_postings": 4,
-      "previous_postings": 9
+      "growth_ratio_wow": 2.0,
+      "recent_postings": 6,
+      "previous_postings": 3
     },
     {
       "title": "professor",
-      "postings": 219,
+      "postings": 230,
       "rank": 8,
-      "growth_ratio_wow": 0.5,
-      "recent_postings": 1,
-      "previous_postings": 2
+      "growth_ratio_wow": 3.67,
+      "recent_postings": 11,
+      "previous_postings": 3
     },
     {
       "title": "sales representative",
-      "postings": 217,
+      "postings": 221,
       "rank": 9,
-      "growth_ratio_wow": 2.0,
-      "recent_postings": 18,
-      "previous_postings": 9
+      "growth_ratio_wow": 1.36,
+      "recent_postings": 15,
+      "previous_postings": 11
     },
     {
       "title": "social media manager",
-      "postings": 210,
+      "postings": 217,
       "rank": 10,
-      "growth_ratio_wow": 2.0,
-      "recent_postings": 12,
+      "growth_ratio_wow": 2.67,
+      "recent_postings": 16,
       "previous_postings": 6
     }
   ],
@@ -624,70 +624,70 @@
       "skill_slug": "excel",
       "skill_name": "Microsoft Excel",
       "category": "Data, Analytics & AI",
-      "postings": 6539,
+      "postings": 6660,
       "rank": 1
     },
     {
       "skill_slug": "qaqc",
       "skill_name": "QA/QC",
       "category": "Engineering (Industrial)",
-      "postings": 3515,
+      "postings": 3571,
       "rank": 2
     },
     {
       "skill_slug": "data-analysis",
       "skill_name": "Data Analysis",
       "category": "Data, Analytics & AI",
-      "postings": 3417,
+      "postings": 3464,
       "rank": 3
     },
     {
       "skill_slug": "networking",
       "skill_name": "Networking",
       "category": "Cloud & DevOps",
-      "postings": 2023,
+      "postings": 2056,
       "rank": 4
     },
     {
       "skill_slug": "quality-control",
       "skill_name": "Quality Control",
       "category": "Engineering (Industrial)",
-      "postings": 1688,
+      "postings": 1709,
       "rank": 5
     },
     {
       "skill_slug": "maintenance",
       "skill_name": "Mechanical Maintenance",
       "category": "Engineering (Industrial)",
-      "postings": 1245,
+      "postings": 1274,
       "rank": 6
     },
     {
       "skill_slug": "machine-learning",
       "skill_name": "Machine Learning",
       "category": "Data, Analytics & AI",
-      "postings": 1160,
+      "postings": 1184,
       "rank": 7
     },
     {
       "skill_slug": "cost-control",
       "skill_name": "Cost Control",
       "category": "Engineering (Industrial)",
-      "postings": 1083,
+      "postings": 1097,
       "rank": 8
     },
     {
       "skill_slug": "statistics",
       "skill_name": "Statistics",
       "category": "Data, Analytics & AI",
-      "postings": 959,
+      "postings": 982,
       "rank": 9
     },
     {
-      "skill_slug": "active-directory",
-      "skill_name": "Active Directory",
-      "category": "Cloud & DevOps",
-      "postings": 759,
+      "skill_slug": "sql",
+      "skill_name": "SQL",
+      "category": "Data, Analytics & AI",
+      "postings": 777,
       "rank": 10
     }
   ]
