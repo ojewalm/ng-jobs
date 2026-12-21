@@ -34,8 +34,8 @@
       "state_code": "NI",
       "state_name": "Niger",
       "zone": "NC",
-      "postings_total": 606,
-      "postings_with_salary": 165,
+      "postings_total": 608,
+      "postings_with_salary": 167,
       "median_salary": 200000.0,
       "p25_salary": 110000.0,
       "p75_salary": 200000.0
@@ -44,8 +44,8 @@
       "state_code": "LA",
       "state_name": "Lagos",
       "zone": "SW",
-      "postings_total": 27462,
-      "postings_with_salary": 4693,
+      "postings_total": 27478,
+      "postings_with_salary": 4706,
       "median_salary": 200000.0,
       "p25_salary": 125000.0,
       "p75_salary": 325000.0
@@ -64,8 +64,8 @@
       "state_code": "FC",
       "state_name": "FCT",
       "zone": "NC",
-      "postings_total": 5959,
-      "postings_with_salary": 1032,
+      "postings_total": 5962,
+      "postings_with_salary": 1035,
       "median_salary": 175000.0,
       "p25_salary": 125000.0,
       "p75_salary": 250000.0
@@ -94,7 +94,7 @@
       "state_code": "AN",
       "state_name": "Anambra",
       "zone": "SE",
-      "postings_total": 1063,
+      "postings_total": 1065,
       "postings_with_salary": 72,
       "median_salary": 175000.0,
       "p25_salary": 125000.0,
@@ -219,7 +219,7 @@
     {
       "company_key": "Nnamdi Azikiwe University",
       "display_name": "Nnamdi Azikiwe University",
-      "postings": 215,
+      "postings": 217,
       "top_titles": [
         "lecturer industrial technology education",
         "lecturer early childhood primary education",
@@ -306,8 +306,8 @@
       "postings": 137,
       "top_titles": [
         "technologist",
-        "hall attendant",
-        "administrative officer"
+        "confidential secretary",
+        "hall attendant"
       ],
       "top_state": "Osun",
       "with_salary": 0
@@ -497,14 +497,14 @@
     {
       "band": "0-1 yr (entry)",
       "ord": 1,
-      "postings": 4615,
+      "postings": 4616,
       "pct_of_specified": 13.6,
       "pct_of_all": 7.5
     },
     {
       "band": "2-3 yr",
       "ord": 2,
-      "postings": 15281,
+      "postings": 15284,
       "pct_of_specified": 45.0,
       "pct_of_all": 24.8
     },
@@ -532,7 +532,7 @@
     {
       "band": "unspecified",
       "ord": 99,
-      "postings": 27531,
+      "postings": 27559,
       "pct_of_specified": 0.0,
       "pct_of_all": 44.8
     }
@@ -542,9 +542,9 @@
       "title": "lecturer",
       "postings": 1052,
       "rank": 1,
-      "growth_ratio_wow": 1.62,
-      "recent_postings": 89,
-      "previous_postings": 55
+      "growth_ratio_wow": 1.48,
+      "recent_postings": 86,
+      "previous_postings": 58
     },
     {
       "title": "driver",
@@ -556,18 +556,18 @@
     },
     {
       "title": "accountant",
-      "postings": 520,
+      "postings": 521,
       "rank": 3,
-      "growth_ratio_wow": 2.25,
+      "growth_ratio_wow": 1.8,
       "recent_postings": 9,
-      "previous_postings": 4
+      "previous_postings": 5
     },
     {
       "title": "sales executive",
-      "postings": 330,
+      "postings": 333,
       "rank": 4,
-      "growth_ratio_wow": 1.07,
-      "recent_postings": 15,
+      "growth_ratio_wow": 1.29,
+      "recent_postings": 18,
       "previous_postings": 14
     },
     {
@@ -582,9 +582,9 @@
       "title": "professor",
       "postings": 299,
       "rank": 6,
-      "growth_ratio_wow": 3.21,
-      "recent_postings": 61,
-      "previous_postings": 19
+      "growth_ratio_wow": 2.81,
+      "recent_postings": 59,
+      "previous_postings": 21
     },
     {
       "title": "business development manager",
@@ -606,9 +606,9 @@
       "title": "assistant lecturer",
       "postings": 232,
       "rank": 9,
-      "growth_ratio_wow": 1.44,
-      "recent_postings": 23,
-      "previous_postings": 16
+      "growth_ratio_wow": 1.29,
+      "recent_postings": 22,
+      "previous_postings": 17
     },
     {
       "title": "sales representative",
@@ -624,14 +624,14 @@
       "skill_slug": "excel",
       "skill_name": "Microsoft Excel",
       "category": "Data, Analytics & AI",
-      "postings": 6976,
+      "postings": 6983,
       "rank": 1
     },
     {
       "skill_slug": "qaqc",
       "skill_name": "QA/QC",
       "category": "Engineering (Industrial)",
-      "postings": 3725,
+      "postings": 3726,
       "rank": 2
     },
     {
@@ -645,7 +645,7 @@
       "skill_slug": "networking",
       "skill_name": "Networking",
       "category": "Cloud & DevOps",
-      "postings": 2159,
+      "postings": 2160,
       "rank": 4
     },
     {
@@ -666,7 +666,7 @@
       "skill_slug": "machine-learning",
       "skill_name": "Machine Learning",
       "category": "Data, Analytics & AI",
-      "postings": 1249,
+      "postings": 1250,
       "rank": 7
     },
     {
