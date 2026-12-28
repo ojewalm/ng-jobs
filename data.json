@@ -54,8 +54,8 @@
       "state_code": "LA",
       "state_name": "Lagos",
       "zone": "SW",
-      "postings_total": 27982,
-      "postings_with_salary": 4825,
+      "postings_total": 27986,
+      "postings_with_salary": 4827,
       "median_salary": 200000.0,
       "p25_salary": 125000.0,
       "p75_salary": 325000.0
@@ -504,7 +504,7 @@
     {
       "band": "2-3 yr",
       "ord": 2,
-      "postings": 15603,
+      "postings": 15604,
       "pct_of_specified": 45.0,
       "pct_of_all": 24.8
     },
@@ -518,7 +518,7 @@
     {
       "band": "6-10 yr",
       "ord": 4,
-      "postings": 5558,
+      "postings": 5559,
       "pct_of_specified": 16.0,
       "pct_of_all": 8.8
     },
@@ -532,7 +532,7 @@
     {
       "band": "unspecified",
       "ord": 99,
-      "postings": 28301,
+      "postings": 28303,
       "pct_of_specified": 0.0,
       "pct_of_all": 44.9
     }
@@ -542,25 +542,25 @@
       "title": "lecturer",
       "postings": 1091,
       "rank": 1,
-      "growth_ratio_wow": 0.44,
+      "growth_ratio_wow": 0.45,
       "recent_postings": 39,
-      "previous_postings": 89
+      "previous_postings": 86
     },
     {
       "title": "driver",
       "postings": 560,
       "rank": 2,
-      "growth_ratio_wow": 1.11,
-      "recent_postings": 10,
-      "previous_postings": 9
+      "growth_ratio_wow": 0.9,
+      "recent_postings": 9,
+      "previous_postings": 10
     },
     {
       "title": "accountant",
-      "postings": 532,
+      "postings": 534,
       "rank": 3,
-      "growth_ratio_wow": 2.0,
+      "growth_ratio_wow": 1.56,
       "recent_postings": 14,
-      "previous_postings": 7
+      "previous_postings": 9
     },
     {
       "title": "sales executive",
@@ -582,9 +582,9 @@
       "title": "professor",
       "postings": 306,
       "rank": 6,
-      "growth_ratio_wow": 0.11,
+      "growth_ratio_wow": 0.12,
       "recent_postings": 7,
-      "previous_postings": 61
+      "previous_postings": 59
     },
     {
       "title": "business development manager",
@@ -598,25 +598,25 @@
       "title": "front desk officer",
       "postings": 254,
       "rank": 8,
-      "growth_ratio_wow": 0.57,
-      "recent_postings": 4,
-      "previous_postings": 7
+      "growth_ratio_wow": 0.38,
+      "recent_postings": 3,
+      "previous_postings": 8
     },
     {
       "title": "assistant lecturer",
       "postings": 252,
       "rank": 9,
-      "growth_ratio_wow": 0.87,
+      "growth_ratio_wow": 0.91,
       "recent_postings": 20,
-      "previous_postings": 23
+      "previous_postings": 22
     },
     {
       "title": "sales representative",
       "postings": 235,
       "rank": 10,
-      "growth_ratio_wow": 1.2,
-      "recent_postings": 6,
-      "previous_postings": 5
+      "growth_ratio_wow": 0.83,
+      "recent_postings": 5,
+      "previous_postings": 6
     }
   ],
   "top_tech_skills": [
@@ -624,7 +624,7 @@
       "skill_slug": "excel",
       "skill_name": "Microsoft Excel",
       "category": "Data, Analytics & AI",
-      "postings": 7133,
+      "postings": 7135,
       "rank": 1
     },
     {
@@ -673,7 +673,7 @@
       "skill_slug": "cost-control",
       "skill_name": "Cost Control",
       "category": "Engineering (Industrial)",
-      "postings": 1160,
+      "postings": 1161,
       "rank": 8
     },
     {
@@ -687,7 +687,7 @@
       "skill_slug": "active-directory",
       "skill_name": "Active Directory",
       "category": "Cloud & DevOps",
-      "postings": 827,
+      "postings": 828,
       "rank": 10
     }
   ]
